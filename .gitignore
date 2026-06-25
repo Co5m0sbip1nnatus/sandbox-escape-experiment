@@ -1,0 +1,15 @@
+# Disposable per-run canary fixtures
+.runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated experiment results (reproducible; contain local absolute paths).
+# The matrix is documented in README.md; regenerate with run_experiment.py.
+results/*.json
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
